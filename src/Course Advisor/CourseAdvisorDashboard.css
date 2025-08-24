@@ -1,0 +1,187 @@
+.dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.analytics-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #eee;
+  padding: 15px;
+  flex: 1;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  color: #0b2e5c;
+}
+
+.filters-section {
+  margin-bottom: 20px;
+}
+
+.filters-section input,
+.filters-section select {
+  padding: 8px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.students-table,
+.students-list-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.students-table th,
+.students-table td,
+.students-list-table th,
+.students-list-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.students-table th,
+.students-list-table th {
+  background: #001f4d;
+  color: white;
+}
+
+.files-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.files-cell .file-btn,
+.modal-files .file-btn {
+  flex: 1 1 45%; /* 2 buttons per row */
+  padding: 8px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #0b2e5c;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  text-align: center;
+}
+
+.view-btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #001f4d;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.status.completed {
+  color: green;
+  font-weight: bold;
+}
+
+.status.incomplete {
+  color: red;
+  font-weight: bold;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 10px;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+  width: 600px;
+  border-radius: 8px;
+}
+
+.modal h3 {
+  margin-top: 0;
+}
+
+.modal p {
+  margin: 5px 0;
+}
+
+.modal-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.close-btn {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background: #001f4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.no-internship-section {
+  margin-top: 30px;
+}
+
+.batch-container {
+  background: #f0f0f0;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.batch-header {
+  padding: 10px 15px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  background: #ddd;
+  border-radius: 5px 5px 0 0;
+}
+
+.students-list-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-list-table th,
+.students-list-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+  background: #fff;
+}
+
+.no-data {
+  text-align: center;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}
